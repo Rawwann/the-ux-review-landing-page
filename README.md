@@ -49,7 +49,6 @@ This is a static HTML and CSS project. No build tools or dependencies are requir
     ```sh
     git clone [https://github.com/Rawwann/the-ux-review-landing-page.git](https://github.com/Rawwann/the-ux-review-landing-page.git)
     ```
-    (Replace `your-username` and `the-ux-review-landing-page` with your actual repository details)
 
 2.  **Navigate to the project directory:**
     ```sh
